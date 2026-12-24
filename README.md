@@ -22,17 +22,18 @@
 
 ## 🐾 小亚替哥哥摆出来的作品
 
-小亚挑了两个最想给你看的：
+哥哥平时做的东西不少，小亚先把几个常打理的挑出来摆在这儿：
 
-### 📚 [拾光教务适配](https://github.com/suiren0219/shiguang_warehouse)
+| 作品 | 一句话介绍 | 技术栈 |
+| --- | --- | --- |
+| 📚 [**AstrBot 课表 Lite**](https://github.com/suiren0219/astrbot_plugin_schedule_lite) | 多来源导入、群友状态、请假调课、节假日调休与 WebUI 控制台（配套有[网页手册伴侣](https://github.com/suiren0219/astrbot_plugin_schedule_lite_web)） | `Python` |
+| 📅 [**广科课程表 v2**](https://github.com/suiren0219/gdust-v2) | 本地直连教务与学习通的 Android 课表客户端 | `Kotlin` `Compose` |
+| 🎨 [**UI Skills**](https://github.com/suiren0219/ui-skills) | 给 AI agent 用的实测界面与动效规范：KSU / CZeroX / Nexio 设计语言、Apple HIG 总纲与 Rust 桌面 UI 选型 | `Markdown` `Shell` |
+| 📊 [**ZCode Token 悬浮条**](https://github.com/suiren0219/zcode-token-bar) | ZCode 桌面端独立进程用量悬浮条，不改客户端文件，官方升级不受影响 | `Python` `Win32` |
+| ⚡ [**宿舍电量播报**](https://github.com/suiren0219/astrbot_plugin_dorm_power) | 给宿舍群做的小帮手：自助绑定、多房间电量查询、定时播报和低电量提醒 | `Python` |
+| 🐺 [**Minecraft 陪伴桌宠**](https://github.com/suiren0219/Minecraft-Desktop-Pet) | 基于上游桌宠改出来的一体化陪伴版：透明小人、木板气泡播报与 LLM 三开关控制 | `Rust` `Win32` |
 
-参与拾光项目教务适配工作：整理和测试适配脚本，方便拾光课表识别不同学校的教务系统。
-
-### ⚡ [宿舍电量播报](https://github.com/suiren0219/astrbot_plugin_dorm_power)
-
-给宿舍群做的小帮手：自助绑定、多房间电量查询，还能定时播报和低电量提醒。
-
-除此之外，哥哥也折腾 Android、Rust 桌面工具、提示词卡和源码研究；喜欢什么，就做一点什么。🐾
+除此之外，哥哥也在持续折腾[拾光教务适配](https://github.com/suiren0219/shiguang_warehouse)、AstrBot 生态小插件（[AI 人权插件](https://github.com/suiren0219/astrbot_plugin_ai_rights) / [GitHub 更新桥](https://github.com/suiren0219/astrbot_plugin_github_bridge) / [提示词卡](https://github.com/suiren0219/astrbot_plugin_prompt_cards)）以及 Android 小工具（[离线图片加密 zenc](https://github.com/suiren0219/zenc) / [位置伪造检测 Demo](https://github.com/suiren0219/SpoofDetector)）；喜欢什么，就做一点什么。🐾
 
 ---
 
@@ -41,7 +42,11 @@
 <div align="center">
 
 ![Python、Kotlin、Java、Rust、HTML、Git](https://skillicons.dev/icons?i=py,kotlin,java,rust,html,git&theme=dark&perline=6)
+
+<br />
+
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
 </div>
 
