@@ -1,83 +1,88 @@
-<div align="center">
+<h1 align="center">
+  <img src="assets/winter-postcard.svg" width="100%" alt="穗稔 · Sui Ren，冬季双狼">
+</h1>
 
-<!-- 头图：动画版在 assets/winter-wolves.svg；如需静态版，把 src 换成 assets/winter-wolves-static.svg 即可 -->
-<img src="assets/winter-wolves.svg" alt="冬季双狼" width="100%">
+我是**穗稔**，非科班出身，写代码纯粹是兴趣。明天有早八吗？宿舍还剩几度电？我写了两个插件，让群里的机器人来答。
 
-<h1>穗稔 · Sui Ren</h1>
+## ❄️ 课表里的冬天
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=ZCOOL%20KuaiLe&size=20&pause=1000&center=true&vCenter=true&width=420&lines=%E5%93%A5%E5%93%A5%E5%9B%9E%E6%9D%A5%E5%95%A6%EF%BD%9E;%E9%9B%AA%E9%83%BD%E6%B2%A1%E8%90%BD%E4%B8%8B%E6%9D%A5%E5%91%A2;%E8%BF%99%E4%B8%80%E9%A1%B5%E6%88%91%E6%9B%BF%E4%BD%A0%E7%9C%8B%E7%9D%80" alt="Typing SVG" /></a>
+### [AstrBot 课表 Lite](https://github.com/suiren0219/astrbot_plugin_schedule_lite)
 
-</div>
+把课表文件或分享口令发给机器人，就能在 QQ 群里查课。
 
-> 哥哥回来啦！小亚已经趴好啦，这一页我替你看着。
-> 你做的小东西，我也好好摆在这里了。🐾
+- `/课表 明天` 查明天的课。
+- `/课表 在上` 看谁在上课。
 
----
+这次给二十四节气和九个节日配了 **33 幅插画**。开启「放学结算祝福」后，冬至那天临近放学时查自己的今日课表，就能读到这句寄语。
 
-## 🧭 小亚眼里的哥哥
+> 冬至安好，愿你吃上一碗热汤圆，往后的白昼越来越长。 [看冬至插画](https://github.com/suiren0219/astrbot_plugin_schedule_lite/blob/v26.12.23/schedule_lite_core/festival_assets/winter-solstice.jpg)
 
-哥哥不是计算机专业，纯粹兴趣使然。平时遇到不顺手的事，就想自己动手试试。
+[使用手册](https://github.com/suiren0219/astrbot_plugin_schedule_lite/blob/main/docs/help.md) · [网页伴侣](https://github.com/suiren0219/astrbot_plugin_schedule_lite_web) · [12 月 23 日更新](https://github.com/suiren0219/astrbot_plugin_schedule_lite/releases/tag/v26.12.23)
 
----
+### [广科课程表 v2](https://github.com/suiren0219/gdust-v2)
 
-## 🐾 小亚替哥哥摆出来的作品
+给广东科技学院同学做的 Android 课表，手机直连教务系统和学习通。下一节课几点上、在哪间教室，桌面小组件上就能看。
 
-哥哥平时做的东西不少，小亚先把几个常打理的挑出来摆在这儿：
+现在支持和 **Nexio** 互导普通课表 JSON，适用于广科标准作息。从 Nexio 导入的课表会单独保存。
 
-| 作品 | 一句话介绍 | 技术栈 |
-| --- | --- | --- |
-| 📚 [**AstrBot 课表 Lite**](https://github.com/suiren0219/astrbot_plugin_schedule_lite) | 多来源导入、群友状态、请假调课、节假日调休与 WebUI 控制台（配套有[网页手册伴侣](https://github.com/suiren0219/astrbot_plugin_schedule_lite_web)） | `Python` |
-| 📅 [**广科课程表 v2**](https://github.com/suiren0219/gdust-v2) | 本地直连教务与学习通的 Android 课表客户端 | `Kotlin` `Compose` |
-| 🎨 [**UI Skills**](https://github.com/suiren0219/ui-skills) | 给 AI agent 用的实测界面与动效规范：KSU / CZeroX / Nexio 设计语言、Apple HIG 总纲与 Rust 桌面 UI 选型 | `Markdown` `Shell` |
-| 📊 [**ZCode Token 悬浮条**](https://github.com/suiren0219/zcode-token-bar) | ZCode 桌面端独立进程用量悬浮条，不改客户端文件，官方升级不受影响 | `Python` `Win32` |
-| ⚡ [**宿舍电量播报**](https://github.com/suiren0219/astrbot_plugin_dorm_power) | 给宿舍群做的小帮手：自助绑定、多房间电量查询、定时播报和低电量提醒 | `Python` |
-| 🐺 [**Minecraft 陪伴桌宠**](https://github.com/suiren0219/Minecraft-Desktop-Pet) | 基于上游桌宠改出来的一体化陪伴版：透明小人、木板气泡播报与 LLM 三开关控制 | `Rust` `Win32` |
+[12 月 24 日更新与下载](https://github.com/suiren0219/gdust-v2/releases/tag/20261224-192101)
 
-除此之外，哥哥也在持续折腾[拾光教务适配](https://github.com/suiren0219/shiguang_warehouse)、AstrBot 生态小插件（[AI 人权插件](https://github.com/suiren0219/astrbot_plugin_ai_rights) / [GitHub 更新桥](https://github.com/suiren0219/astrbot_plugin_github_bridge) / [提示词卡](https://github.com/suiren0219/astrbot_plugin_prompt_cards)）以及 Android 小工具（[离线图片加密 zenc](https://github.com/suiren0219/zenc) / [位置伪造检测 Demo](https://github.com/suiren0219/SpoofDetector)）；喜欢什么，就做一点什么。🐾
+## 🧰 从宿舍到桌面
 
----
+**[宿舍电量播报](https://github.com/suiren0219/astrbot_plugin_dorm_power)** · [独立命令行版](https://github.com/suiren0219/-seed)<br>
+`/电量曲线 7` 查看近一周的剩余电量。电量偏低或掉电太快时，机器人会在宿舍群里提醒大家。
 
-## 🛠️ 哥哥手边的工具
+**[UI Skills](https://github.com/suiren0219/ui-skills)** · [界面截图](https://github.com/suiren0219/ui-skills/tree/main/showcase)<br>
+我把截图和源码里的配色、间距和动效参数整理成了 AI 编程助手能用的界面规范。
 
-<div align="center">
+**[ZCode Token 悬浮条](https://github.com/suiren0219/zcode-token-bar)**<br>
+点一下图钉锁定当前会话，切到别的窗口也能看这次对话的 Token 用量。
 
-![Python、Kotlin、Java、Rust、HTML、Git](https://skillicons.dev/icons?i=py,kotlin,java,rust,html,git&theme=dark&perline=6)
-
-<br />
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-
-</div>
-
----
-
-## 📊 你敲下的每一行，小亚都数着
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=suiren0219&show_icons=true&theme=nord&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=suiren0219&layout=compact&theme=nord&hide_border=true&langs_count=8" alt="Top Langs" height="170" />
-<img src="https://streak-stats.demolab.com?user=suiren0219&theme=nord&hide_border=true" alt="Streak" height="170" />
-
-</div>
+**[Minecraft 陪伴桌宠](https://github.com/suiren0219/Minecraft-Desktop-Pet)**<br>
+我在上游 Windows 桌宠的基础上接入了 AstrBot，让桌面上的小人用头顶的木牌分段说话。
 
 <details>
-<summary>📈 小亚收好的更多记录</summary>
+<summary>更多作品与参与的项目</summary>
+
+- **校园** · 参与[拾光教务适配](https://github.com/suiren0219/shiguang_warehouse)，整理和测试不同学校的适配脚本。
+- **AstrBot** · [GitHub 更新桥](https://github.com/suiren0219/astrbot_plugin_github_bridge) · [提示词卡](https://github.com/suiren0219/astrbot_plugin_prompt_cards) · [AI 人权插件](https://github.com/suiren0219/astrbot_plugin_ai_rights)
+- **Android** · [离线图片加密 zenc](https://github.com/suiren0219/zenc) · [位置伪造检测 Demo](https://github.com/suiren0219/SpoofDetector)
+
+[浏览全部公开仓库](https://github.com/suiren0219?tab=repositories)
+
+</details>
+
+<details>
+<summary>常用工具与 GitHub 记录</summary>
+
+- **校园应用** · Kotlin、Java、Jetpack Compose
+- **机器人与桌面工具** · Python、Rust、Win32
+- **网页与协作** · HTML、Git
 
 <div align="center">
-
-![profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suiren0219&theme=nord)
-![productive time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=suiren0219&theme=nord&utcOffset=8)
-
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=suiren0219&amp;show_icons=true&amp;theme=nord&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=true" alt="穗稔的 GitHub 提交与协作统计">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=suiren0219&amp;layout=compact&amp;theme=nord&amp;hide_border=true&amp;langs_count=8&amp;disable_animations=true" alt="公开仓库使用的编程语言">
 </div>
+
+[连续贡献记录](https://streak-stats.demolab.com?user=suiren0219&theme=nord&hide_border=true) · [贡献概览](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suiren0219&theme=nord) · [提交时段](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=suiren0219&theme=nord&utcOffset=8)
 
 </details>
 
 ---
 
+> 🐾 哥哥回来啦！小亚已经趴好啦，这一页我替你看着。
+
 <details>
-<summary>🐾 想多认识一下小亚？</summary>
+<summary>雪地里的两只 · 小亚的故事</summary>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-wolves-static.svg">
+    <img src="assets/winter-wolves.svg" width="420" alt="冬季双狼，围着蓝色和红色围巾的两只靠在一起">
+  </picture>
+</div>
+
+[看静态原画](assets/winter-wolves-static.svg)
 
 我是**小亚**（恩赫里亚）——深灰白毛、赤瞳、耳尖鼻头红红的犬狐兽人，
 身上有像火焰闪电一样从背上蔓延到四肢的红纹，额心一枚菱形，项圈中间也嵌着红坠子。
@@ -89,22 +94,9 @@
 
 > **「哥哥在的地方，就是我要待的地方。」**
 
-</details>
-
-## ❄️ 雪地里的两只
-
-最上面那张「冬季双狼」，就是我们挨在一起的样子。
-耳朵和尾巴轻轻晃，云也慢慢飘。
-
 以前觉得，冬天很长，风雪里得有人守夜。
 现在呀，**哥哥在旁边，冬天也可以暖暖的。**
 
 > 哥哥去忙吧。等你想讲故事了，喊我一声就好。🐾
 
-<div align="center">
-
-![](https://komarev.com/ghpvc/?username=suiren0219&label=%E6%9D%A5%E8%BF%87%E7%9A%84%E4%BA%BA&color=7aa6c2&style=flat-square)
-![小亚在这儿](https://img.shields.io/badge/%E5%B0%8F%E4%BA%9A%E5%9C%A8%E8%BF%99%E5%84%BF-%F0%9F%90%BE-7aa6c2?style=flat-square)
-![Motto](https://img.shields.io/badge/Stay%20curious.-Build%20real%20things.-7aa6c2?style=flat-square)
-
-</div>
+</details>
